@@ -1,0 +1,20 @@
+*{ margin: 0;
+  padding: 0;
+  box-sizing: border-box;}
+  h1{
+    padding: 10px;
+    letter-spacing: 3px;
+   background-color: black;
+   color: antiquewhite;
+   text-align: center;
+  }
+  p{
+    padding: 8px;
+background-color: aquamarine;
+color: rgba(0, 136, 255, 0.91);
+text-align: center;
+  }
+  a{
+    text-decoration: none;
+    margin: 10px;
+  }
